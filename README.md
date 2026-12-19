@@ -93,7 +93,7 @@ MediaPipe processes poses locally from a recorded clip. The demo uses occupancy 
 </p>
 
 <p align="center">
-  Spotted a better baseline, a missing variable or a dataset worth exploring? I’d love to hear your idea.
+  Have a dataset where the simplest model is surprisingly hard to beat? I’d love to hear about it.
 </p>
 
 <p align="center">
