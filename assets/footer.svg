@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="146" viewBox="0 0 960 146" role="img" aria-labelledby="caption">
+<title id="caption">What would you test next?</title>
+<defs>
+<radialGradient id="bg" r="68%"><stop stop-color="#282050"/><stop offset="1" stop-color="#0b0e20"/></radialGradient>
+<linearGradient id="strand"><stop stop-color="#589aff"/><stop offset=".6" stop-color="#a193ff"/><stop offset="1" stop-color="#efbcff"/></linearGradient>
+<g id="lines" fill="none" stroke="url(#strand)" stroke-width="1.6">
+<path d="M-10 18 C58 148 86 -20 162 73" opacity="0.40"/>
+<path d="M-10 29 C58 134 86 -5 162 73" opacity="0.45"/>
+<path d="M-10 40 C58 120 86 10 162 73" opacity="0.50"/>
+<path d="M-10 51 C58 106 86 25 162 73" opacity="0.55"/>
+<path d="M-10 62 C58 92 86 40 162 73" opacity="0.60"/>
+<path d="M-10 73 C58 78 86 55 162 73" opacity="0.65"/>
+<path d="M-10 84 C58 64 86 70 162 73" opacity="0.70"/>
+<path d="M-10 95 C58 50 86 85 162 73" opacity="0.75"/>
+<path d="M-10 106 C58 36 86 100 162 73" opacity="0.80"/>
+<path d="M-10 117 C58 22 86 115 162 73" opacity="0.85"/>
+<path d="M-10 128 C58 8 86 130 162 73" opacity="0.90"/>
+<path class="trace" d="M-10 29 C58 134 86 -5 162 73" stroke="#f5eaff" stroke-width="2.5" stroke-dasharray="12 210" stroke-dashoffset="-67"/>
+<circle cx="162" cy="73" r="10" fill="#beabff" stroke="none" opacity=".14"/>
+<circle cx="162" cy="73" r="4" fill="#e4ccff" stroke="none"/>
+</g>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){.trace{animation:flow 5s linear infinite}}@keyframes flow{to{stroke-dashoffset:-289}}</style>
+<rect width="960" height="146" rx="20" fill="url(#bg)"/>
+<use href="#lines"/><use href="#lines" transform="translate(960 0) scale(-1 1)"/>
+<text x="480" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="44" fill="#f6f5ff">What would you test next?</text>
+</svg>
