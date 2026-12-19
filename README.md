@@ -18,53 +18,42 @@ Before any model gets a fancy name, it has to beat a simple average. If it can't
 
 ## 🔬 Experiments
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kisara00555/trafficpulse">🚦 TrafficPulse</a></h3>
-      <i>AI-assisted learning project.</i><br>
-      <b>Question:</b> can recent traffic counts beat a weekday-and-hour average?<br>
-      <b>Finding:</b> yes, by 32.0% MAE on a time-ordered holdout at one station, after auditing missing hours, duplicate timestamps and leakage.<br>
-      <sub><code>Python</code> · <code>pandas</code> · <code>scikit-learn</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏪 Outlet Intelligence Engine</h3>
-      <b>Question:</b> where should a LKR 5M budget go across 20,000+ outlets?<br>
-      <b>Finding:</b> an explainable XGBoost + SHAP pipeline with OpenStreetMap features and a budget optimiser. Data Storm v7.0 finalist, team of three.<br>
-      <sub><code>Python</code> · <code>XGBoost</code> · <code>SHAP</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kisara00555/DS-in-Python">📚 Startup Funding RAG Assistant</a></h3>
-      <b>Question:</b> can a prototype find the right passage inside funding PDFs?<br>
-      <b>Finding:</b> chunking, embeddings and ChromaDB retrieval, served through a FastAPI interface.<br>
-      <sub><code>Python</code> · <code>FastAPI</code> · <code>ChromaDB</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kisara00555/AisleSense">🛒 AisleSense</a></h3>
-      <b>Question:</b> can aisle occupancy drive lighting and staff alerts?<br>
-      <b>Finding:</b> a team demo with pose processing on recorded video, a staff review interface and simulated lighting.<br>
-      <sub><code>MediaPipe</code> · <code>FastAPI</code> · <code>SQLite</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://github.com/Kisara00555/gene-expression-cancer-classification">🧬 Gene Expression Classification</a></h3>
-      <b>Question:</b> can gene expression separate cancer from normal samples?<br>
-      <sub><code>Python</code> · <code>Bioinformatics</code></sub>
-    </td>
-  </tr>
-</table>
+### [🚦 TrafficPulse](https://github.com/Kisara00555/trafficpulse)
+
+<i>AI-assisted learning project.</i><br>
+<b>Question:</b> can recent traffic counts beat a weekday-and-hour average?<br>
+<b>Finding:</b> yes, by 32.0% MAE on a time-ordered holdout at one station, after auditing missing hours, duplicate timestamps and leakage.<br>
+`Python` · `pandas` · `scikit-learn`
+
+### 🏪 Outlet Intelligence Engine
+
+<b>Question:</b> where should a LKR 5M budget go across 20,000+ outlets?<br>
+<b>Finding:</b> an explainable XGBoost + SHAP pipeline with OpenStreetMap features and a budget optimiser. Data Storm v7.0 finalist, team of three.<br>
+`Python` · `XGBoost` · `SHAP`
+
+### [📚 Startup Funding RAG Assistant](https://github.com/Kisara00555/DS-in-Python)
+
+<b>Question:</b> can a prototype find the right passage inside funding PDFs?<br>
+<b>Finding:</b> chunking, embeddings and ChromaDB retrieval, served through a FastAPI interface.<br>
+`Python` · `FastAPI` · `ChromaDB`
+
+### [🛒 AisleSense](https://github.com/Kisara00555/AisleSense)
+
+<b>Question:</b> can aisle occupancy drive lighting and staff alerts?<br>
+<b>Finding:</b> a team demo with pose processing on recorded video, a staff review interface and simulated lighting.<br>
+`MediaPipe` · `FastAPI` · `SQLite`
+
+### [🧬 Gene Expression Classification](https://github.com/Kisara00555/gene-expression-cancer-classification)
+
+<b>Question:</b> can gene expression separate cancer from normal samples?<br>
+`Python` · `Bioinformatics`
 
 ## 🧰 Lab bench
 
-| | |
-| --- | --- |
-| **Languages** | Python · SQL · R · Java |
-| **Modelling** | scikit-learn · XGBoost · SHAP · PyTorch · TensorFlow/Keras |
-| **Data and BI** | pandas · NumPy · Power BI · Excel · PostgreSQL · MySQL |
-| **Build and ship** | Git · Jupyter · FastAPI · ChromaDB |
+- **Languages** &nbsp; Python · SQL · R · Java
+- **Modelling** &nbsp; scikit-learn · XGBoost · SHAP · PyTorch · TensorFlow/Keras
+- **Data and BI** &nbsp; pandas · NumPy · Power BI · Excel · PostgreSQL · MySQL
+- **Build and ship** &nbsp; Git · Jupyter · FastAPI · ChromaDB
 
 ## 🎯 Next experiment
 
