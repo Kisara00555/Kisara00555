@@ -15,7 +15,8 @@ Before any model gets a fancy name, it has to beat a simple average. If it can't
 
 ## Research interests
 
-- **Bioinformatics & computational biology** — How do patterns in gene expression and protein structure help explain disease?
+- **Bioinformatics** — How can gene expression data help distinguish cancer samples from normal tissue?
+- **Computational biology** — How do changes in protein structure help explain disease?
 - **Cheminformatics & molecular modelling** — How can we represent molecules so a model can learn which structural features influence their properties?
 - **Artificial intelligence & machine learning (AI/ML)** — How can we explain a prediction, measure uncertainty and spot the cases where a model fails?
 - **Computational neuroscience** — What can time series and signal processing reveal about patterns in brain activity?
