@@ -1,91 +1,73 @@
-<div align="center">
-
-<img alt="Kisara Wethmin" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=120&section=header&text=Kisara%20Wethmin&fontSize=40&fontColor=58a6ff&fontAlignY=70&animation=fadeIn" width="100%"/>
-
-# `> Building Intelligent Systems from Data`
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Data+Science+%26+ML+Student+%40+NSBM+Green+University;Aspiring+AI+Engineer;Bioinformatics+%26+Cheminformatics+Enthusiast;Turning+Raw+Data+into+Real+Intelligence)](https://git.io/typing-svg)
-
-<p>
-  <a href="https://linkedin.com/in/kisara-wethmin-0608a2382">
-    <img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:kwethmin005@gmail.com">
-    <img alt="Email Kisara" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://kaggle.com/kisarawethmin">
-    <img alt="Kaggle profile" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-  </a>
+<p align="center">
+  <img src="assets/header.svg" alt="Kisara Wethmin, Data Science undergraduate. What can the data actually tell us?" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/kisara-wethmin-0608a2382/">LinkedIn</a> ·
+  <a href="mailto:kwethmin005@gmail.com">Email</a> ·
+  <a href="https://www.kaggle.com/kisarawethmin">Kaggle</a>
+</p>
 
-</div>
+## 🧪 My rule: beat the boring baseline first
 
-[Featured Projects](#featured-projects) · [Project Lab](#project-lab) · [All public repositories](https://github.com/Kisara00555?tab=repositories)
+Before any model gets a fancy name, it has to beat a simple average. If it can't, I haven't learned anything yet. That habit shapes everything below: check the data, split by time, compare honestly, then explain the result.
 
-## Featured Projects
+<p align="center">
+  <img src="assets/trafficpulse.svg" alt="TrafficPulse reduced mean absolute error by 32.0 percent versus a weekday and hour baseline" width="100%">
+</p>
 
-### [TrafficPulse](https://github.com/Kisara00555/trafficpulse) · Hourly traffic forecasting
+## 🔬 Experiments
 
-AI-assisted learning project. The pipeline checks missing hours and duplicate timestamps, builds lag features, and tests for leakage before evaluating forecasts in time order.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kisara00555/trafficpulse">🚦 TrafficPulse</a></h3>
+      <i>AI-assisted learning project.</i><br>
+      <b>Question:</b> can recent traffic counts beat a weekday-and-hour average?<br>
+      <b>Finding:</b> yes, by 32.0% MAE on a time-ordered holdout at one station, after auditing missing hours, duplicate timestamps and leakage.<br>
+      <sub><code>Python</code> · <code>pandas</code> · <code>scikit-learn</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏪 Outlet Intelligence Engine</h3>
+      <b>Question:</b> where should a LKR 5M budget go across 20,000+ outlets?<br>
+      <b>Finding:</b> an explainable XGBoost + SHAP pipeline with OpenStreetMap features and a budget optimiser. Data Storm v7.0 finalist, team of three.<br>
+      <sub><code>Python</code> · <code>XGBoost</code> · <code>SHAP</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kisara00555/DS-in-Python">📚 Startup Funding RAG Assistant</a></h3>
+      <b>Question:</b> can a prototype find the right passage inside funding PDFs?<br>
+      <b>Finding:</b> chunking, embeddings and ChromaDB retrieval, served through a FastAPI interface.<br>
+      <sub><code>Python</code> · <code>FastAPI</code> · <code>ChromaDB</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Kisara00555/AisleSense">🛒 AisleSense</a></h3>
+      <b>Question:</b> can aisle occupancy drive lighting and staff alerts?<br>
+      <b>Finding:</b> a team demo with pose processing on recorded video, a staff review interface and simulated lighting.<br>
+      <sub><code>MediaPipe</code> · <code>FastAPI</code> · <code>SQLite</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/Kisara00555/gene-expression-cancer-classification">🧬 Gene Expression Classification</a></h3>
+      <b>Question:</b> can gene expression separate cancer from normal samples?<br>
+      <sub><code>Python</code> · <code>Bioinformatics</code></sub>
+    </td>
+  </tr>
+</table>
 
-| Weekday/hour baseline | TrafficPulse model | Historical holdout |
-| :---: | :---: | :---: |
-| 272.9 vehicles/hour MAE | **185.6 vehicles/hour MAE** | 6,533 observed hours at one I-94 station |
+## 🧰 Lab bench
 
-**32.0% lower mean absolute error** on the Jan–Sep 2018 holdout. The demo replays historical forecasts, and interval coverage varies by hour. [Read the evaluation](https://github.com/Kisara00555/trafficpulse/blob/main/docs/HOLDOUT_RESULTS.md)
-
-| Project | What you can explore |
+| | |
 | --- | --- |
-| [📚 Startup Funding RAG Assistant](https://github.com/Kisara00555/DS-in-Python) | Python coursework covering PDF extraction, chunking, embeddings, ChromaDB retrieval, and a FastAPI interface. |
-| [💡 AisleSense](https://github.com/Kisara00555/AisleSense) | Team Everguard retail demo with recorded-video pose processing, staff review, and simulated aisle lighting. [Team credits](https://github.com/Kisara00555/AisleSense/blob/main/ATTRIBUTION.md) |
+| **Languages** | Python · SQL · R · Java |
+| **Modelling** | scikit-learn · XGBoost · SHAP · PyTorch · TensorFlow/Keras |
+| **Data and BI** | pandas · NumPy · Power BI · Excel · PostgreSQL · MySQL |
+| **Build and ship** | Git · Jupyter · FastAPI · ChromaDB |
 
-## Project Lab
+## 🎯 Next experiment
 
-| Experiment | What it covers |
-| --- | --- |
-| [SMA Data Science](https://github.com/Kisara00555/sma-data-science) | Logistic regression and decision tree comparison on a small **synthetic** dataset. |
-| [Treatment Response Prediction](https://github.com/Kisara00555/DPR-Assignment-Group-B) | Group coursework using R to explore treatment response prediction. |
-| [Gene Expression Classification](https://github.com/Kisara00555/gene-expression-cancer-classification) | An experiment on distinguishing cancer and normal samples using gene expression data. |
-| Sales Dashboard | Power BI dashboard for exploring sales trends. |
-| Student Performance Prediction | Python machine learning exercise focused on student performance. |
-| UniLink | University competition team project for student and staff messaging and information sharing. |
+**Hypothesis:** a team with a messy dataset and an honest question will get more from someone who checks the data before trusting the model.
 
-## 🧠 Who I Am
-
-```python
-kisara = {
-    "study": "BSc (Hons) in Data Science · NSBM Green University",
-    "expected_graduation": 2028,
-    "focus": ["AI & ML Engineering", "RAG", "Bioinformatics", "Analytics & Business Intelligence"],
-    "interests": ["bioinformatics", "cheminformatics"],
-}
-```
-
-## ⚡ Technical Toolkit
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-E3B516?style=for-the-badge&logo=powerbi&logoColor=111111)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-</div>
-
-## 📊 GitHub Activity
-
-[Contribution activity](https://github.com/Kisara00555?tab=overview#js-contribution-activity) · [Public repositories](https://github.com/Kisara00555?tab=repositories)
-
-My GitHub contribution graph is also visible below this README.
-
-<div align="center">
-
-<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:51408a,50:261842,100:0d1117&height=80&section=footer" width="100%"/>
-
-</div>
+**Method:** a conversation. **Contact:** [kwethmin005@gmail.com](mailto:kwethmin005@gmail.com)
