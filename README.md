@@ -10,9 +10,9 @@
   <a href="https://www.kaggle.com/kisarawethmin">Kaggle</a>
 </p>
 
-I’m **Kisara**, a Data Science undergraduate at NSBM Green University in Sri Lanka. I’m looking for an internship in **analytics, data engineering or applied machine learning**.
+I’m **Kisara**, a Data Science undergraduate at NSBM Green University in Sri Lanka. My projects range from forecasting traffic and retail demand to classifying tissue samples using gene expression data.
 
-My first test for a forecast is simple. Can it beat an average you could calculate in a spreadsheet? My next question is where it still gets things wrong.
+**Does the pattern hold somewhere else?** That’s the question I keep coming back to. For a traffic forecast, that might mean another road. For a gene expression classifier, it might mean samples from another lab.
 
 ## <img src="assets/projects.svg" alt="Selected projects" width="100%">
 
@@ -75,9 +75,9 @@ MediaPipe processes poses locally from a recorded clip. The demo uses occupancy 
 
 ## <img src="assets/interests.svg" alt="Research interests" width="100%">
 
-- **Bioinformatics** — How can gene expression data help distinguish cancer samples from normal tissue?
+- **Bioinformatics** — Which genes consistently help a classifier distinguish tumour samples from normal tissue?
 - **Computational biology** — How do changes in protein structure help explain disease?
-- **Cheminformatics & molecular modelling** — How can we represent molecules so a model can learn which structural features influence their properties?
+- **Cheminformatics & molecular modelling** — How much can a model learn about a molecule’s properties from its structure?
 - **Artificial intelligence & machine learning (AI/ML)** — How can we explain a prediction, measure uncertainty and spot the cases where a model fails?
 - **Computational neuroscience** — What can time series and signal processing reveal about patterns in brain activity?
 
@@ -86,10 +86,18 @@ MediaPipe processes poses locally from a recorded clip. The demo uses occupancy 
 - **Languages** &nbsp; Python · SQL · R · Java
 - **Modelling** &nbsp; scikit-learn · XGBoost · SHAP · PyTorch · TensorFlow/Keras
 - **Data and BI** &nbsp; pandas · NumPy · Power BI · Excel · PostgreSQL · MySQL
-- **Build and ship** &nbsp; Git · Jupyter · FastAPI · ChromaDB
+- **Development tools** &nbsp; Git · Jupyter · FastAPI · ChromaDB
 
-### Get in touch
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="What would you test next?">
+</p>
 
-Have a dataset where the simplest model is surprisingly hard to beat? I’d love to hear about it.
+<p align="center">
+  Spotted a better baseline, a missing variable or a dataset worth exploring? I’d love to hear your idea.
+</p>
 
-[kwethmin005@gmail.com](mailto:kwethmin005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kisara-wethmin-0608a2382/) · [Portfolio](https://kisara00555.github.io/)
+<p align="center">
+  <a href="mailto:kwethmin005@gmail.com"><strong>kwethmin005@gmail.com</strong></a> ·
+  <a href="https://www.linkedin.com/in/kisara-wethmin-0608a2382/">LinkedIn</a> ·
+  <a href="https://kisara00555.github.io/">Portfolio</a>
+</p>
