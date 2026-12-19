@@ -4,16 +4,76 @@
 
 <p align="center">
   <a href="https://kisara00555.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://kisara00555.github.io/Kisara-Wethmin-CV.pdf">CV</a> ·
   <a href="https://www.linkedin.com/in/kisara-wethmin-0608a2382/">LinkedIn</a> ·
   <a href="mailto:kwethmin005@gmail.com">Email</a> ·
   <a href="https://www.kaggle.com/kisarawethmin">Kaggle</a>
 </p>
 
-## My rule is to beat the boring baseline first
+I’m **Kisara**, a Data Science undergraduate at NSBM Green University in Sri Lanka. I’m looking for an internship in **analytics, data engineering or applied machine learning**.
 
-Before any model gets a fancy name, it has to beat a simple average. If it can't, I haven't learned anything yet. That habit shapes everything below: check the data, split by time, compare honestly, then explain the result.
+My first test for a forecast is simple. Can it beat an average you could calculate in a spreadsheet? My next question is where it still gets things wrong.
 
-## Research interests
+## <img src="assets/projects.svg" alt="Selected projects" width="100%">
+
+### [Outlet Intelligence Engine](https://kisara00555.github.io/#outlets)
+
+**Where should a beverage company spend LKR 5 million?** Our **Data Storm v7.0 finalist** team modelled demand across 20,000+ Sri Lankan outlets and built a budget optimiser for the Western Province.
+
+<details>
+<summary>How we explained the recommendations</summary>
+
+We added nearby places from OpenStreetMap to the outlet data, predicted demand with an XGBoost ensemble and used SHAP to show which features influenced each estimate. Our three-person team delivered a web app, predictions, a technical report and a pitch deck.
+
+</details>
+
+### [TrafficPulse](https://github.com/Kisara00555/trafficpulse)
+
+**Can recent traffic counts beat a weekday-and-hour average?** Mean absolute error fell from 272.9 to 185.6 vehicles per hour, a **32.0% reduction**.
+
+<details>
+<summary>What the test covered</summary>
+
+I checked for missing hours, duplicate timestamps and data leakage. The [time-ordered evaluation](https://github.com/Kisara00555/trafficpulse/blob/main/docs/HOLDOUT_RESULTS.md) covered 6,533 observed hours at one I-94 station from January to September 2018. I’d want a second station before generalising the result.
+
+AI-assisted learning project using Python, pandas and scikit-learn.
+
+</details>
+
+### [Gene Expression Classification](https://github.com/Kisara00555/gene-expression-cancer-classification)
+
+**Can gene expression distinguish cancer samples from normal tissue?** This Python project is where my interests in **bioinformatics and classification** meet.
+
+<details>
+<summary>What I would test next</summary>
+
+I’d check whether the same patterns hold in samples collected by a different lab. That would help separate biological differences from differences in how the data was collected.
+
+</details>
+
+### [Startup Funding RAG Assistant](https://github.com/Kisara00555/DS-in-Python)
+
+**Which paragraph in a funding report supports the answer?** Our prototype retrieves passages from startup funding PDFs through a **FastAPI** interface.
+
+<details>
+<summary>Follow a question through the system</summary>
+
+The pipeline extracts PDF text, splits it into passages and represents them as embeddings. ChromaDB retrieves passages relevant to the question. I’d check the retrieved evidence first if an answer looked wrong.
+
+</details>
+
+### [AisleSense](https://github.com/Kisara00555/AisleSense)
+
+**Could aisle occupancy guide lighting and staff alerts?** Our **Team Everguard** demo connects recorded video to a staff review screen and simulated lighting.
+
+<details>
+<summary>What the demo actually does</summary>
+
+MediaPipe processes poses locally from a recorded clip. The demo uses occupancy to simulate lighting changes and lets staff review alerts. The project uses FastAPI and SQLite. [Meet the team](https://github.com/Kisara00555/AisleSense/blob/main/ATTRIBUTION.md).
+
+</details>
+
+## <img src="assets/interests.svg" alt="Research interests" width="100%">
 
 - **Bioinformatics** — How can gene expression data help distinguish cancer samples from normal tissue?
 - **Computational biology** — How do changes in protein structure help explain disease?
@@ -21,49 +81,15 @@ Before any model gets a fancy name, it has to beat a simple average. If it can't
 - **Artificial intelligence & machine learning (AI/ML)** — How can we explain a prediction, measure uncertainty and spot the cases where a model fails?
 - **Computational neuroscience** — What can time series and signal processing reveal about patterns in brain activity?
 
-## Experiments
-
-### `01` [TrafficPulse](https://github.com/Kisara00555/trafficpulse)
-
-<i>AI-assisted learning project.</i><br>
-<b>Question:</b> can recent traffic counts beat a weekday-and-hour average?<br>
-<b>Finding:</b> after checking missing hours, duplicate timestamps and leakage, the model reduced mean absolute error by **32.0%**, from 272.9 to 185.6 vehicles per hour. The [time-ordered evaluation](https://github.com/Kisara00555/trafficpulse/blob/main/docs/HOLDOUT_RESULTS.md) covered 6,533 observed hours at one I-94 station from January to September 2018.<br>
-`Python` · `pandas` · `scikit-learn`
-
-### `02` Outlet Intelligence Engine
-
-<b>Question:</b> where should a LKR 5M budget go across 20,000+ outlets?<br>
-<b>Finding:</b> an explainable XGBoost + SHAP pipeline with OpenStreetMap features and a budget optimiser. Data Storm v7.0 finalist, team of three.<br>
-`Python` · `XGBoost` · `SHAP`
-
-### `03` [Startup Funding RAG Assistant](https://github.com/Kisara00555/DS-in-Python)
-
-<b>Question:</b> can a prototype find the right passage inside funding PDFs?<br>
-<b>Finding:</b> chunking, embeddings and ChromaDB retrieval, served through a FastAPI interface.<br>
-`Python` · `FastAPI` · `ChromaDB`
-
-### `04` [AisleSense](https://github.com/Kisara00555/AisleSense)
-
-<b>Question:</b> can aisle occupancy drive lighting and staff alerts?<br>
-<b>Finding:</b> a team demo with pose processing on recorded video, a staff review interface and simulated lighting.<br>
-`MediaPipe` · `FastAPI` · `SQLite`
-
-### `05` [Gene Expression Classification](https://github.com/Kisara00555/gene-expression-cancer-classification)
-
-<b>Question:</b> can gene expression separate cancer from normal samples?<br>
-`Python` · `Bioinformatics`
-
-## Lab bench
+## <img src="assets/bench.svg" alt="Lab bench" width="100%">
 
 - **Languages** &nbsp; Python · SQL · R · Java
 - **Modelling** &nbsp; scikit-learn · XGBoost · SHAP · PyTorch · TensorFlow/Keras
 - **Data and BI** &nbsp; pandas · NumPy · Power BI · Excel · PostgreSQL · MySQL
 - **Build and ship** &nbsp; Git · Jupyter · FastAPI · ChromaDB
 
-## Next experiment
+### Get in touch
 
-**Hypothesis:** a team with a messy dataset and an honest question will get more from someone who checks the data before trusting the model.
+Have a dataset where the simplest model is surprisingly hard to beat? I’d love to hear about it.
 
-**Method:** a conversation about analytics, data engineering or applied ML.
-
-**Contact:** [kwethmin005@gmail.com](mailto:kwethmin005@gmail.com)
+[kwethmin005@gmail.com](mailto:kwethmin005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kisara-wethmin-0608a2382/) · [Portfolio](https://kisara00555.github.io/)
